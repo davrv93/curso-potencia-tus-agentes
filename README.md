@@ -4,7 +4,7 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Potencia tus agentes con RTK, Cortex, Graphify y Caveman: menos tokens, más poder. Tres clases en vivo: domingo 8 y martes 10 de noviembre de 9:30 a 10:45 pm, y lunes 16 de noviembre de 9:15 a 10:30 pm.
 
-**6 sesiones** · 5 dictadas · 3 con grabación · 2 con video resumen
+**6 sesiones** · 5 dictadas · 3 con grabación · 3 con video resumen
 
 ## Sesiones
 
@@ -12,7 +12,7 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 |---|---|---|---|---|---|
 | 1 | Grupo 1 | dom 8 nov 2026, 9:30 p. m. | [Clase 1 · Menos tokens: RTK y el ahorro de contexto](#pt-01) | [▶ ver](https://jmd-learn.online/cursos/) | 1 |
 | 2 | Grupo 1 | mar 10 nov 2026, 9:30 p. m. | [Clase 2 · Más poder: Cortex y Graphify](#pt-02) | [▶ ver](https://us06web.zoom.us/rec/share/KvJgqvKN8B9JQAv3o7DDy8YQRc_BRurdweRoVKPuWHQY3dAATWQfi1maoaz5EB4.i51dPwh3P9XRJZFb?pwd=DOZ2T9mbiEo931FCcQAAIAAAAOuKl8fibyJLoYpu0jQr3PI1RMDZvwUs3oeXbRO7YIqWuMsEsmI2a1prULcNKYSFVzAwMDAwNA) | 3 |
-| 3 | Grupo 1 | lun 16 nov 2026, 9:15 p. m. | [Clase 3 · Caveman y la medición del ahorro](#pt-03) | [▶ ver](https://us06web.zoom.us/rec/share/ObrsINBH5AvPI3296rrMYa6Uf0oGrPO8cfDBCwhmSIDzGKbZw-iwNbVkFV1F36KT.twuOv-r8jfdJDjd7?pwd=DO1MLK1A18ganTYhCgAAIAAAAGtDn6l6zRPbMCvEZCGaH38BzkpDu9ADxa5saZ7hDRtr9Ml0G9XWFNRG0-EYETjAHTAwMDAwNA) | — |
+| 3 | Grupo 1 | lun 16 nov 2026, 9:15 p. m. | [Clase 3 · Caveman y la medición del ahorro](#pt-03) | [▶ ver](https://us06web.zoom.us/rec/share/ObrsINBH5AvPI3296rrMYa6Uf0oGrPO8cfDBCwhmSIDzGKbZw-iwNbVkFV1F36KT.twuOv-r8jfdJDjd7?pwd=DO1MLK1A18ganTYhCgAAIAAAAGtDn6l6zRPbMCvEZCGaH38BzkpDu9ADxa5saZ7hDRtr9Ml0G9XWFNRG0-EYETjAHTAwMDAwNA) | 1 |
 | 1 | Grupo 2 | dom 22 nov 2026, 11:45 a. m. | [Clase 1 · Menos tokens: RTK y el ahorro de contexto](#pt2-01) | — | — |
 | 2 | Grupo 2 | dom 29 nov 2026, 11:30 a. m. | [Clase 2 · Más poder: Cortex y Graphify](#pt2-02) | — | — |
 | 3 | Grupo 2 | dom 6 dic 2026, 11:30 a. m. | [Clase 3 · Caveman y la medición del ahorro](#pt2-03) | próxima | — |
@@ -74,6 +74,9 @@ Lo que aprendes:
 - Medir el antes y el después y dejarlo por escrito
 
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/ObrsINBH5AvPI3296rrMYa6Uf0oGrPO8cfDBCwhmSIDzGKbZw-iwNbVkFV1F36KT.twuOv-r8jfdJDjd7?pwd=DO1MLK1A18ganTYhCgAAIAAAAGtDn6l6zRPbMCvEZCGaH38BzkpDu9ADxa5saZ7hDRtr9Ml0G9XWFNRG0-EYETjAHTAwMDAwNA) · código `fa=uXWe4`
+
+🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-potencia-tus-agentes/releases/download/videos/pt-03-resumen-1min.mp4)
 
 <a id="pt2-01"></a>
 ### Grupo 2 · Clase 1 · Menos tokens: RTK y el ahorro de contexto
